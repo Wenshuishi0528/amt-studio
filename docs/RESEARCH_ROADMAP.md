@@ -58,6 +58,16 @@ evidence, together with genuinely new artist-disjoint accompanied-vocal
 reference/correction data; it is not another reuse of scored Vocadito or
 Phoenix material.
 
+Task 007D therefore freezes a lead-vocal-only MVP around the retained
+BS-Roformer `vocal_quality_a` plus GAME medium route. It admits MIR-1K only as
+private non-commercial research data, verifies its archive and complete file
+inventory on a Hyak compute node, and freezes singer/recording-group-disjoint
+development, blind-test, and holdout identities from filenames and hashes
+before any model output or pitch-label value is inspected. The next experiment
+must first predeclare how the separated stereo channels form a product-like
+mixture and how frame contours are scored; it must not jump directly to
+training or Gate 4.
+
 ## Phase D: Learned correction
 
 Start with a note-level or sequence-level reranker/refiner. Candidate features can include:

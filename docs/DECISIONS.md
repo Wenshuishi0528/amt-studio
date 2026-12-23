@@ -116,3 +116,15 @@ new artist-disjoint instrumental blind benchmark; a failure scopes v1 to lead
 vocal melody and is not retuned. The completed probe failed all three frozen
 conditions, primarily because voicing false alarm reached `0.9648`; therefore
 the direct-mix instrumental route is rejected for v1. See ADR 0011.
+
+## D-019: Scope the research MVP to separated lead vocal and require new data
+
+The retained research route is BS-Roformer `vocal_quality_a` followed by GAME
+medium, producing one performance-timing lead-vocal melody track. It does not
+claim automatic instrumental melody, multi-track accuracy, production
+readiness, or Gate 4 passage. Every Vocadito singer, both MedleyDB Sample
+tracks, and the owner's existing songs have prior exposure, so their revealed
+results remain diagnostic/development evidence and cannot tune a new split.
+Task 007D admits MIR-1K only as private non-commercial research data and
+freezes metadata-only singer/recording-group splits before candidate
+inference. See ADR 0012.

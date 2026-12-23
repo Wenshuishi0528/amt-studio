@@ -173,6 +173,37 @@ decision rejects Basic Pitch direct full mix as the v1 instrumental
 main-melody route. No new instrumental blind set is acquired for this rejected
 route, and the v1 research scope is lead-vocal main melody.
 
+## Task 007D accompanied-vocal data boundary
+
+Task 007D does not score a model. It freezes the research MVP and admits new
+data before a later baseline experiment. The retained route is
+`vocal_quality_a` followed by GAME medium, and its only target is one
+performance-timing lead-vocal melody track.
+
+All 29 Vocadito singer IDs, both MedleyDB Sample tracks, and the owner's three
+supplied songs have prior development, listening, correction, or blind
+exposure. Their results may describe failure modes and justify retaining GAME,
+but they cannot select a new threshold, calibration, variant, excerpt, or
+split.
+
+MIR-1K intake and splitting obey these pre-inference rules:
+
+- the official archive is downloaded, safely extracted, hashed, and inventoried
+  only in a Hyak Slurm compute allocation;
+- development, blind-test, and holdout singer IDs are selected by a fixed
+  SHA-256 rank over filename metadata;
+- `SingerId_SongId` recording groups cannot cross splits;
+- raw numeric song tokens are not treated as globally unique composition IDs,
+  so cross-singer composition identity remains unavailable;
+- audio is not listened to, pitch-label values are not parsed, and no candidate
+  is run or inspected before the split manifest is frozen.
+
+The provided manual pitch contour is frame-level evidence. A later experiment
+must predeclare the stereo-channel-to-full-mix construction, separator and GAME
+lineage, frame tolerances, voicing metrics, candidate seal, and stop rule before
+scoring. Frame metrics can falsify the retained route, but cannot alone pass
+Gate 4 or replace matched human note-correction evidence.
+
 ## Freeze and annotation protocol
 
 1. Write an `amt-benchmark-spec/v1` file whose non-overlapping excerpts

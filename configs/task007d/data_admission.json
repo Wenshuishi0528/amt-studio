@@ -1,0 +1,146 @@
+{
+  "schema": "amt-task007d-data-admission/v1",
+  "task": "007D",
+  "product_scope": {
+    "mode": "lead_vocal_main_melody_only",
+    "eligible_audio": "full songs or excerpts with a clearly identifiable lead vocal",
+    "retained_baseline": {
+      "separator_route": "vocal_quality_a",
+      "separator_model_family": "BS-Roformer",
+      "melody_route": "game-medium",
+      "input_lineage": "selected_lead_vocal_stem"
+    },
+    "canonical_output": "performance_timing_voice_note_events_jsonl",
+    "not_claimed": [
+      "automatic instrumental main melody",
+      "polyphonic or multi-track transcription accuracy",
+      "production readiness",
+      "Gate 4 passage"
+    ]
+  },
+  "prohibited_reuse": {
+    "datasets": {
+      "vocadito_v3": {
+        "all_singer_ids_exposed": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9",
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S20",
+          "S21",
+          "S22",
+          "S23",
+          "S24",
+          "S25",
+          "S26",
+          "S27",
+          "S28",
+          "S29"
+        ],
+        "withheld_track_ids_with_exposed_singers": [
+          28,
+          31,
+          40
+        ],
+        "allowed_role": "diagnostic_only"
+      },
+      "medleydb_sample": {
+        "exposed_tracks": [
+          "LizNelson_Rainfall",
+          "Phoenix_ScotchMorris"
+        ],
+        "allowed_role": "diagnostic_or_development_only"
+      },
+      "private_owner_songs": {
+        "exposed_public_aliases": [
+          "development-song-a",
+          "blind-song-b",
+          "private-song-c"
+        ],
+        "allowed_role": "development_or_correction_only"
+      }
+    },
+    "old_blind_outputs_may": [
+      "describe failure modes",
+      "justify retaining GAME as the baseline",
+      "scope the MVP to lead vocals"
+    ],
+    "old_blind_outputs_must_not": [
+      "select new thresholds",
+      "fit calibration",
+      "rank new candidate variants",
+      "choose excerpts",
+      "be relabeled as development data"
+    ]
+  },
+  "candidate_dataset": {
+    "name": "MIR-1K",
+    "official_archive_url": "http://mirlab.org/dataset/public/MIR-1K.zip",
+    "expected_archive_bytes": 1022400042,
+    "expected_wav_clips": 1000,
+    "expected_singers": 19,
+    "expected_singer_song_recording_groups": 110,
+    "annotation": "manual frame-level pitch contour",
+    "audio_layout": "accompaniment and lead vocal in separate stereo channels",
+    "license_status": "not_explicitly_stated_on_official_dataset_page",
+    "upstream_checksum_available": false,
+    "transport_security": "official direct archive is HTTP",
+    "allowed_project_use": "private_noncommercial_research_only",
+    "redistribution_authorized": false,
+    "commercial_product_use_authorized": false
+  },
+  "admission_requirements": {
+    "archive": [
+      "exact expected byte size",
+      "observed SHA-256 recorded after download",
+      "no absolute paths, traversal members, backslash paths, or symlinks",
+      "expanded size at most 20 GiB"
+    ],
+    "inventory": [
+      "exactly 1000 WAV clips",
+      "exactly one pitch-label file per WAV stem",
+      "exactly 19 singer IDs",
+      "exactly 110 singer/song recording groups",
+      "every extracted regular file hash recorded"
+    ],
+    "split_freeze": [
+      "split selection uses filenames and dataset metadata only",
+      "candidate output and candidate quality remain uninspected before freeze",
+      "development, blind test, and holdout are singer-disjoint",
+      "development, blind test, and holdout are singer/song recording-group-disjoint",
+      "cross-singer composition identity is unavailable and must not be claimed",
+      "all clip and source hashes are bound before inference"
+    ]
+  },
+  "experiment_preconditions": {
+    "must_exist_before_candidate_inference": [
+      "verified private intake_manifest.json",
+      "immutable split_manifest.json",
+      "development and blind identities derived without listening or label inspection",
+      "GAME and separator route identities pinned to existing verified workers"
+    ],
+    "minimum_evidence": {
+      "development_clips": 20,
+      "blind_test_clips": 20,
+      "development_singers": 4,
+      "blind_test_singers": 4
+    },
+    "frame_pitch_metrics_are_sufficient_for_gate4": false,
+    "matched_human_correction_evidence_still_required": true
+  }
+}

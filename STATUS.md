@@ -1,12 +1,15 @@
 # Project status
 
-Current product milestone: Task 009B3Q packages the completed Task 009B3O/P
-maintenance changes as AMT Studio 0.2.1 Private Beta
-Research status: Gate 4 remains not passed for the rejected fusion routes; no
-new dataset, fusion, retuning, or training work is in the product critical path
-Current task: publish and verify v0.2.1 without including Task 007D work
-Next task: owner feedback from continued multi-song use
-Current branch: `main`
+AMT Studio 0.2.2 Private Beta (build 4) includes the public research tools for
+[Task 007D](tasks/007D_LEAD_VOCAL_DATA_ADMISSION.md). The app retains its
+existing MuScriptor multitrack and optional GAME large melody routes.
+
+The separate lead-vocal study targets BS-Roformer and GAME medium. Seven
+synthetic tests cover the intake and split tools. The private Hyak run and
+real split freeze remain pending. Gate 4 remains open and there are no new
+accuracy measurements. See the [release notes](docs/releases/V0.2.2.md).
+
+## Previous milestones
 
 Implemented for Task 009B3Q:
 

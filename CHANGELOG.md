@@ -4,6 +4,15 @@ This project records changes by numbered research task until formal semantic
 versions and releases begin. Dates and commit identifiers refer to the local
 Git history.
 
+## v0.2.2 — Lead-vocal research tools — 2026-12-23
+
+- Added a MIR-1K archive inventory, audio and pitch-label pairing checks,
+  and reproducible development, blind-test, and holdout splits by singer.
+- Added the Slurm intake job, admission rules, ADR 0012, and seven tests
+  using synthetic fixtures. Private intake and split verification remain pending.
+- Included the multitrack workspace screenshot in the release documentation.
+  App and backend versions advance to `0.2.2 (4)` with no model changes.
+
 ## v0.2.1 — Slurm recovery and compact completed library — 2026-08-04
 
 ### Fixed

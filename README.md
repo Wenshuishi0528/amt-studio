@@ -14,8 +14,7 @@ model execution, job management, multitrack auditioning, piano-roll editing,
 and MIDI export into one interface while preserving both raw model output and
 subsequent user edits.
 
-> 当前版本：**AMT Studio 0.2.1 Private Beta**
-> Current release: **AMT Studio 0.2.1 Private Beta**
+> **AMT Studio 0.2.2 Private Beta** · [下载 / Downloads](https://github.com/Wenshuishi0528/amt-studio/releases/tag/v0.2.2) · [更新说明 / Release notes](docs/releases/V0.2.2.md)
 
 ![AMT Studio cover](apps/AMTStudioMac/Support/AMTStudioCover.png)
 
@@ -24,6 +23,10 @@ subsequent user edits.
 ![AMT Studio multitrack workspace](docs/images/amt-studio-multitrack-workspace.jpg)
 
 ## 中文
+
+### 0.2.2 更新
+
+本版新增 [MIR-1K 研究工具](tasks/007D_LEAD_VOCAL_DATA_ADMISSION.md)，用于核对音频与音高标注的配对关系，并按歌手划分开发集、盲测集和留出集。工具已通过模拟数据测试，真实数据验证待完成。应用内的转录模型和编辑流程保持不变。
 
 ### 它能做什么
 
@@ -106,6 +109,14 @@ Release 附件中的 macOS 应用仍需要与仓库源码和轻量 Python 后台
 [AUTHORIZATION_AND_PROVENANCE.md](docs/AUTHORIZATION_AND_PROVENANCE.md)。
 
 ## English
+
+### What's new in 0.2.2
+
+The [MIR-1K research tools](tasks/007D_LEAD_VOCAL_DATA_ADMISSION.md) check
+audio and pitch-label pairs and assign each singer to one of three sets for
+development, blind testing, or holdout. Tests use synthetic data. Verification
+on the actual archive is pending. The app's transcription models and editing
+workflow are unchanged.
 
 ### What it does
 
@@ -221,4 +232,4 @@ weights, and datasets remain subject to their own terms. See
 
 ---
 
-AMT Studio 0.2.1 Private Beta · `wenshuishi26`
+AMT Studio 0.2.2 Private Beta · `wenshuishi26`
